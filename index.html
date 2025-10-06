@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pooja — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Lottie -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.10.2/lottie.min.js"></script>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="72" tabindex="0">
+
+  <!-- NAVBAR -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-light fixed-top py-3">
+    <div class="container">
+   
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<header id="hero" class="hero-alt">
+  <div class="container">
+    <div class="row align-items-center">
+
+<!-- Text Content -->
+<div class="col-lg-6 text-center text-lg-start mb-5 mb-lg-0 d-flex flex-column justify-content-center hero-text-block">
+
+  <div class="greeting d-flex align-items-center justify-content-center justify-content-lg-start gap-3 mb-3" style="animation: fadeInDown 1s ease forwards;">
+    <span class="wave-emoji" style="font-size: 2.5rem; animation: wave 2.5s infinite;">👋</span>
+    <h1 class="fw-bold" style="font-family: 'Playfair Display', serif; font-size: 3rem; line-height: 1.1; color: #6a3ea1;">
+      Hello,<br>
+      I'm <span class="name-gradient" style="background: linear-gradient(90deg, #845ec2, #d05ce3); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Poojarani</span>
+    </h1>
+  </div>
+
+  <p class="lead text-muted" style="max-width: 400px; font-weight: 500; font-size: 1.1rem; letter-spacing: 0.03em; margin-bottom: 1.5rem;">
+    Crafting seamless backend solutions to empower stunning frontends.
+  </p>
+
+  <div class="btn-group d-flex justify-content-center justify-content-lg-start gap-3" style="animation: fadeInUp 1s ease 0.5s forwards; opacity: 0;">
+    <a href="#projects" class="btn btn-outline-custom px-4 py-2" style="font-weight: 600; border-radius: 30px; font-size: 0.9rem;">
+      🚀 Explore Projects
+    </a>
+    <a href="#contact" class="btn btn-primary-custom px-4 py-2" style="font-weight: 600; border-radius: 30px; font-size: 0.9rem;">
+      📩 Contact Me
+    </a>
+  </div>
+</div>
+  <div class="col-lg-6 d-none d-lg-block text-center">
+        <lottie-player
+          src="https://assets4.lottiefiles.com/packages/lf20_0yfsb3a1.json"
+          background="transparent"
+          speed="1"
+          style="width: 350px; height: 350px; margin: 0 auto;"
+          loop autoplay>
+        </lottie-player>
+      </div>
+    </div>
+  </div>
+</header> 
+  <section id="about" class="about-alt py-5" style="background: linear-gradient(135deg, #fef6f9, #e8f1f8);">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left: Illustration -->
+      <div class="col-lg-5 text-center mb-4 mb-lg-0 position-relative">
+        <div class="avatar-card shadow-lg rounded-circle overflow-hidden mx-auto" style="width: 200px; height: 200px; backdrop-filter: blur(12px); background: rgba(255 255 255 / 0.25); border: 1.5px solid rgba(255 255 255 / 0.3); transition: transform 0.4s ease, box-shadow 0.4s ease;">
+          <img src="/./images/pijus.jpg" alt="Pooja Rani Swain"  width="300" height="200" class="img-fluid">
+        </div>
+        <div class="shape-pink"></div>
+        <div class="shape-blue"></div>
+      </div>
+
+      <!-- Right: About Content -->
+      <div class="col-lg-7">
+        <h2 class="fw-bold gradient-text mb-3">About Me</h2>
+        <p class="lead text-muted">
+          I craft <strong>modern, accessible web applications</strong> with 
+          clean front-end design and robust back-end logic.  
+          My passion lies in transforming ideas into functional products and 
+          streamlining workflows with thoughtful, maintainable code.
+        </p>
+        <div class="info-card mt-4 p-4 shadow-sm rounded" style="backdrop-filter: blur(12px); background: rgba(255 255 255 / 0.3); border: 1.5px solid rgba(255 255 255 / 0.25); transition: box-shadow 0.3s ease;">
+          <h5 class="mb-1">Pooja Rani Swain</h5>
+          <p class="mb-0 text-muted small">
+            Full-Stack Developer • Open to Opportunities • India
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="skills" class="py-5 skills-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold gradient-text">My Skills</h2>
+      <p class="text-muted">Technologies I master to craft smooth & stunning web experiences</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4">
+          <div class="icon-circle"><i class="bi bi-braces-asterisk"></i></div>
+          <h5 class="fw-bold mt-3">Frontend</h5>
+          <p class="small">HTML, CSS, JavaScript</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4">
+          <div class="icon-circle"><i class="bi bi-bootstrap-fill"></i></div>
+          <h5 class="fw-bold mt-3">Bootstrap</h5>
+          <p class="small">Bootstrap,Thymeleaf</p>
+        </div>
+      </div>
+
+    
+
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4">
+          <div class="icon-circle"><i class="bi bi-server"></i></div>
+          <h5 class="fw-bold mt-3">Backend</h5>
+          <p class="small">Java, Spring Boot</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4">
+          <div class="icon-circle"><i class="bi bi-database-fill"></i></div>
+          <h5 class="fw-bold mt-3">Databases</h5>
+          <p class="small">MySQL, JDBC</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4">
+          <div class="icon-circle"><i class="bi bi-database-fill"></i></div>
+          <h5 class="fw-bold mt-3">Frameworks</h5>
+          <p class="small">Spring Boot,JDBC</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4">
+          <div class="icon-circle"><i class="bi bi-tools"></i></div>
+          <h5 class="fw-bold mt-3">Tools</h5>
+          <p class="small">Git, Postman, VS, STS, Eclipse</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- PROJECTS -->
+<section id="projects" class="py-5 projects-section">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold gradient-text">Projects</h2>
+      <p class="text-muted">Filterable gallery — click a card to view details</p>
+    </div>
+
+    <div class="d-flex justify-content-center gap-2 mb-4 flex-wrap">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="frontend">Frontend</button>
+      <button class="filter-btn" data-filter="backend">Backend</button>
+      <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+    </div>
+
+    <div id="projectsGrid" class="row g-4">
+      <!-- Project Card -->
+      <div class="col-md-4 project-item" data-cat="frontend">
+        <div class="project-card"
+        data-code="https://github.com/yourusername/portfolio"
+       data-live="https://yourusername.github.io/portfolio">
+          <img src="/./images/pexels.jpg" alt=""  width="300" height="200">
+          <div class="card-content">
+            <h5>Portfolio Website</h5>
+            <p>Responsive portfolio using Bootstrap and Lottie.</p>
+            <div class="tags">
+              <span>Frontend</span>
+              <button class="view-project">View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 project-item" data-cat="fullstack">
+        <div class="project-card"
+        data-code="https://github.com/yourusername/portfolio"
+       data-live="https://yourusername.github.io/portfolio">
+          <img src="/./images/photo.avif" alt="" width="300" height="200">
+          <div class="card-content">
+            <h5>E-Commerce App</h5>
+            <p>Shopping app with cart, orders and payments.</p>
+            <div class="tags">
+              <span>Fullstack</span>
+              <button class="view-project">View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 project-item" data-cat="backend">
+        <div class="project-card"
+        data-code="https://github.com/poojaraniswain123/Student-Management-System"
+       data-live="https://github.com/poojaraniswain123/Student-Management-System">
+          <img src="/./images/student.jpg" alt="" width="300" height="200">
+          <div class="card-content">
+            <h5>Student Management</h5>
+            <p>Designed to efficiently and manage information</p>
+            <div class="tags">
+              <span>Backend</span>
+              <button class="view-project">View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Project Modal -->
+<div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="projectModalLabel">Project Title</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img id="projectImage" src="" alt="" class="img-fluid rounded mb-3">
+        <p id="projectDescription"></p>
+          <div class="mt-3">
+    <a id="codeLink" href="#" target="_blank" class="btn btn-primary me-2">Source Code</a>
+    <a id="liveLink" href="#" target="_blank" class="btn btn-outline-primary">Live Demo</a>
+  </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+ <!-- EXPERIENCE -->
+<section id="experience" class="py-5" style="background:#f9f9ff;">
+  <div class="container">
+    <h2 class="fw-bold gradient-text text-center mb-5">Experience & Education</h2>
+    <div class="row g-4">
+      <div class="col-md-6"><div class="p-4 shadow-sm rounded bg-white h-100"><h5>Full Stack Developer Intern</h5><p class="text-muted small mb-1">XYZ Company • Jan 2024 – Jun 2024</p><p>Worked on building REST APIs in Spring Boot and integrated with frontend using Thymeleaf + Bootstrap.</p></div></div>
+      <div class="col-md-6"><div class="p-4 shadow-sm rounded bg-white h-100"><h5>B.Tech in Computer Science</h5><p class="text-muted small mb-1">ABC University • 2020 – 2024</p><p>Graduated with strong foundation in Java, DBMS, and Web Technologies.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="py-5">
+  <div class="container">
+    <h2 class="fw-bold gradient-text text-center mb-5">Certificates & Achievements</h2>
+    <div class="row g-4 text-center">
+      <div class="col-md-4"><div class="p-4 shadow-sm rounded bg-light"><i class="bi bi-patch-check-fill text-primary fs-2"></i><h6 class="mt-3">Java Certification</h6><p class="small text-muted">Oracle Certified Java Programmer</p></div></div>
+      <div class="col-md-4"><div class="p-4 shadow-sm rounded bg-light"><i class="bi bi-award-fill text-success fs-2"></i><h6 class="mt-3">Hackathon Winner</h6><p class="small text-muted">1st Place in Smart India Hackathon 2023</p></div></div>
+      <div class="col-md-4"><div class="p-4 shadow-sm rounded bg-light"><i class="bi bi-cloud-fill text-danger fs-2"></i><h6 class="mt-3">AWS Cloud Practitioner</h6><p class="small text-muted">Amazon Web Services Fundamentals</p></div></div>
+    </div>
+  </div>
+</section>
+<!-- CONTACT (Gradient Border Card) -->
+<div class="row justify-content-center">
+  <div class="col-md-6 col-lg-5">
+    <div class="card p-4 border-0"
+         style="border-radius: 16px; background: white; box-shadow: 0 6px 18px rgba(0,0,0,0.1); border: 3px solid transparent; background-image: linear-gradient(white, white), linear-gradient(45deg, #ff6ec7, #5e60ce); background-origin: border-box; background-clip: content-box, border-box;">
+      <div class="card-body">
+
+        <!-- Heading -->
+        <h5 class="fw-bold text-center mb-2" style="color: #5e60ce;">Contact Me</h5>
+        <p class="text-muted text-center small mb-3">Always open to collaboration & ideas.</p>
+
+        <!-- Form -->
+        <form>
+          <div class="mb-2">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="mb-2">
+            <input type="email" class="form-control" placeholder="Your Email" required>
+          </div>
+          <div class="mb-2">
+            <textarea class="form-control" rows="3" placeholder="Message"></textarea>
+          </div>
+          <button class="btn btn-gradient w-100" type="submit"
+                  style="background: linear-gradient(45deg, #ff6ec7, #5e60ce); color:white; border:none;">
+            Send
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Lottie Player Script -->
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+  <!-- FOOTER -->
+  
+
+  <!-- PROJECT MODAL -->
+  <div class="modal fade" id="projectModal" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body p-0">
+          <div class="row g-0">
+            <div class="col-md-6">
+              <img id="modalImg" src="" alt="" class="img-fluid h-100 w-100 object-fit-cover">
+            </div>
+            <div class="col-md-6 p-4">
+              <h3 id="modalTitle"></h3>
+              <p id="modalDesc" class="text-muted"></p>
+              <div class="mt-3">
+                <a id="liveLink" class="btn btn-outline-primary me-2" href="#" target="_blank">Live Demo</a>
+                <a id="codeLink" class="btn btn-primary" href="#" target="_blank">Source Code</a>
+              </div>
+              <div class="mt-4 text-end">
+                <button class="btn btn-sm btn-secondary" data-bs-dismiss="modal">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- FOOTER -->
+<footer class="py-4 text-center" style="background:#222; color:#ddd;">
+  <div class="container">
+    <p class="mb-2">© 2025 Pooja Rani Swain — All Rights Reserved</p>
+    <div class="social-links">
+      <a href="https://github.com/yourusername" target="_blank" class="text-light mx-2"><i class="bi bi-github fs-4"></i></a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank" class="text-light mx-2"><i class="bi bi-linkedin fs-4"></i></a>
+      <a href="mailto:youremail@example.com" class="text-light mx-2"><i class="bi bi-envelope-fill fs-4"></i></a>
+    </div>
+  </div>
+</footer>
+  <!-- Bootstrap JS + Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
